@@ -35,6 +35,16 @@ The application combines Retrieval-Augmented Generation (RAG), semantic search, 
 | PyMuPDF               | PDF text extraction       |
 | Hugging Face          | Model integration         |
 
+##  Participant
+| Field            | Value                                  |
+| ---------------- | -------------------------------------- |
+| Full Name        | Jana Essam Abdellateif                 |
+| Project Name     | SciVerify                              |
+| GitHub Username  | janaessamlateif-afk                    |
+| Challenge Batch  | November–December 2026                 |
+| Training Program | Large Language Models (LLMs) Program  |
+| Organization     | [**Edrak for AI**](https://edrak4ai.com/en) |
+
 ##  How It Works
 
 1. User enters a scientific claim.
