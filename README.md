@@ -1,6 +1,13 @@
 # Sciverify
 AI-powered scientific claim verification system using RAG, FAISS, and Large Language Models.
 
+## Demo
+
+
+https://github.com/user-attachments/assets/abaff4dd-2b79-4182-a59f-7ca47d03de4b
+
+
+
 ##  Project Overview
 
 SciVerify is an AI-powered scientific claim verification system designed to evaluate scientific statements using evidence retrieved from research papers.
